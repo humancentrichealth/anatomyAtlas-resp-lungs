@@ -1,0 +1,779 @@
+{
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "job": "RESP-LUNGS",
+  "assetId": "urn:qualia:anatomy:medical-atlas:respiratory:adult-reference:adult-bilateral-five-lobe-eighteen-segment-pulmonary-parenchyma-oblique-horizontal-fissures-hilum-and-pleural-cavities-skl2:r3",
+  "producer": "w76-p4-resp-bilateral-five-lobe-lungs",
+  "scope": "Five physically distinct adult lobes and true fissural separations, with 18 registered bronchopulmonary territories, bilateral mediastinal pleural sleeves and costodiaphragmatic recesses, and an active same-frame complete bronchial and six-channel pulmonary hilar composition. The native signed primary contains the proximal tracheobronchial geometry, both pleural regions and each lung lobe.",
+  "openScope": "A representative engineering anatomy and movement chart. Ordinary costal pleural liquid film and dependent recess dimensions are deliberately enlarged for teaching and field resolution. The primary uses a continuous supporting parietal wall. Individual hilar reflection and terminal acinar continuum are simplified. Distal airways and pulmonary vascular roots have separately active registered native geometry. Patient anatomy, pressure or transport calibration, and clinical deployment remain open.",
+  "memberKey": "outputs/adult-bilateral-five-lobe-eighteen-segment-pulmonary-parenchyma-oblique-horizontal-fissures-hilum-and-pleural-cavities-skl2.10d",
+  "selection": {
+    "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/selection.json",
+    "sha256": "a393ee85b2c8b36b99da64de4144c6569443913f947c694edb53e8249552ef12",
+    "bytes": 8978
+  },
+  "selectionSha256": "a393ee85b2c8b36b99da64de4144c6569443913f947c694edb53e8249552ef12",
+  "reopenMatch": true,
+  "planeReviews": {
+    "coronal-bilateral-lobes-bronchial-tree": {
+      "member": "outputs/sections/coronal-bilateral-lobes-bronchial-tree.json",
+      "reason": "Exact orthogonal regional morphology control on the mounted source. Separate same-coordinate qualified lumen companions carry the named picks."
+    },
+    "axial-pulmonary-hila-fissures": {
+      "member": "outputs/sections/axial-pulmonary-hila-fissures.json",
+      "reason": "Exact orthogonal regional morphology control on the mounted source. Separate same-coordinate qualified lumen companions carry the named picks."
+    },
+    "sagittal-right-three-lobes-pleura": {
+      "member": "outputs/sections/sagittal-right-three-lobes-pleura.json",
+      "reason": "Exact orthogonal regional morphology control on the mounted source. Separate same-coordinate qualified lumen companions carry the named picks."
+    }
+  },
+  "targetReviews": {
+    "urn:qualia:anatomy:medical-atlas:respiratory:adult-reference:adult-bilateral-five-lobe-eighteen-segment-pulmonary-parenchyma-oblique-horizontal-fissures-hilum-and-pleural-cavities-skl2:r3#bilateral-tracheobronchial-segmental-airway-lumen": {
+      "mode": "anatomically-open",
+      "member": "outputs/sections/axial-superior-offset-registered-tracheal-lumen.json",
+      "sourceSha256": "bdd394393e2a81a0c21840a80896ae46e490b1ddd56411a0e654b4ee0fd8c03e",
+      "genuineLumenTriangles": 29424,
+      "excludedBoundaryTriangles": 0,
+      "offTargetComponents": 0,
+      "planeRegistration": {
+        "reference": [
+          0.0,
+          1.0,
+          0.0,
+          -0.052
+        ],
+        "selected": [
+          0.0,
+          1.0,
+          0.0,
+          -0.127
+        ],
+        "normalAngleDegrees": 0.0,
+        "axialOffsetMetres": 0.07500000000000001
+      },
+      "boundaryComparison": {
+        "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/physical-cap-airway.json",
+        "sha256": "4ec97b9244b209a16f41fb7eed647e629800c92e97df6307ab33a1eba6596e13",
+        "bytes": 1368
+      },
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/physical-cap-airway.json",
+          "sha256": "4ec97b9244b209a16f41fb7eed647e629800c92e97df6307ab33a1eba6596e13",
+          "bytes": 1368
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/airway-natural-patency.json",
+          "sha256": "be8b67a1bedd17ecc4293abf5daab62dc2712a0ef18ffa320e20fe3671b2492e",
+          "bytes": 6316
+        }
+      ]
+    },
+    "urn:qualia:anatomy:medical-atlas:respiratory:adult-reference:adult-bilateral-five-lobe-eighteen-segment-pulmonary-parenchyma-oblique-horizontal-fissures-hilum-and-pleural-cavities-skl2:r3#right-pleural-costodiaphragmatic-cavity": {
+      "mode": "enclosed",
+      "member": "outputs/sections/axial-inferior-offset-right-registered-costodiaphragmatic-cavity.json",
+      "sourceSha256": "89092106147968a1e4cdf3f4c464ebb2655600236b1c637117dd0ade70b000f4",
+      "genuineLumenTriangles": 1040,
+      "excludedBoundaryTriangles": 108,
+      "offTargetComponents": 0,
+      "planeRegistration": {
+        "reference": [
+          0.0,
+          1.0,
+          0.0,
+          -0.052
+        ],
+        "selected": [
+          0.0,
+          1.0,
+          0.0,
+          0.1
+        ],
+        "normalAngleDegrees": 0.0,
+        "axialOffsetMetres": -0.152
+      },
+      "boundaryComparison": {
+        "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/physical-cap-right-contracted-ends.json",
+        "sha256": "36cdcaaf0a7f2d0733c007aa9246fbd2a1a7f1beb900e6c64215e62fb890b39a",
+        "bytes": 2059
+      },
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/physical-cap-right-contracted-ends.json",
+          "sha256": "36cdcaaf0a7f2d0733c007aa9246fbd2a1a7f1beb900e6c64215e62fb890b39a",
+          "bytes": 2059
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/pleura-separated-signs-contracted-ends.json",
+          "sha256": "fff297c0f2e826ce59a26f91906edb39532423f76331164ed7082f395171b2bc",
+          "bytes": 12940
+        }
+      ]
+    },
+    "urn:qualia:anatomy:medical-atlas:respiratory:adult-reference:adult-bilateral-five-lobe-eighteen-segment-pulmonary-parenchyma-oblique-horizontal-fissures-hilum-and-pleural-cavities-skl2:r3#left-pleural-costodiaphragmatic-cavity": {
+      "mode": "enclosed",
+      "member": "outputs/sections/axial-inferior-offset-left-registered-costodiaphragmatic-cavity.json",
+      "sourceSha256": "4c6f6830f5a9f0daa3e66bb6c6a6278a7553e91107faf37b07ec2e05d9ff501b",
+      "genuineLumenTriangles": 1003,
+      "excludedBoundaryTriangles": 99,
+      "offTargetComponents": 0,
+      "planeRegistration": {
+        "reference": [
+          0.0,
+          1.0,
+          0.0,
+          -0.052
+        ],
+        "selected": [
+          0.0,
+          1.0,
+          0.0,
+          0.1
+        ],
+        "normalAngleDegrees": 0.0,
+        "axialOffsetMetres": -0.152
+      },
+      "boundaryComparison": {
+        "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/physical-cap-left-contracted-ends.json",
+        "sha256": "8b5afd9131e90a82b151661072fbce3170a8bf5188b5946d2255a0ba44039279",
+        "bytes": 2112
+      },
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/physical-cap-left-contracted-ends.json",
+          "sha256": "8b5afd9131e90a82b151661072fbce3170a8bf5188b5946d2255a0ba44039279",
+          "bytes": 2112
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/pleura-separated-signs-contracted-ends.json",
+          "sha256": "fff297c0f2e826ce59a26f91906edb39532423f76331164ed7082f395171b2bc",
+          "bytes": 12940
+        }
+      ]
+    }
+  },
+  "artifacts": [
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/selection.json",
+      "sha256": "a393ee85b2c8b36b99da64de4144c6569443913f947c694edb53e8249552ef12"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/strict-member-verification.json",
+      "sha256": "9e6729c7e3a0f1dc04f47e6d33de9ef62a9bcb15c1053844f45883fe57715bf4"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/native-output-verification.json",
+      "sha256": "f7755c457754c35ed8070f080a6cffeefde85c2800d71e7351d597f05bd11844"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/native-model-validation.json",
+      "sha256": "84fe29fd569141032f26b452d3523457176a90ec4668420a9e0f9816fa9165da"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/active-native-composition.json",
+      "sha256": "2dfcfe00cfd0b239e655b9c699e0ea2818e2d2aec496db893a18de9dc52b39d7"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/active-assembly-replay/active-assembly-native-replay.json",
+      "sha256": "467422e0d6e1e1d3d06e6c94ba55ff459f8b188f8d5250200ea249bee632859d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/eighteen-exact-lobar-placements.json",
+      "sha256": "aff78c8ffd190f4448640ef936408de4e0766d5826b112f43ce662951ca628eb"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/native-semantic-replay.json",
+      "sha256": "50232f4dbe60c7b901b1c0ec0bf17ed34be88a83d5e9366065ef2ce03006f543"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/airway-natural-patency.json",
+      "sha256": "be8b67a1bedd17ecc4293abf5daab62dc2712a0ef18ffa320e20fe3671b2492e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/pleura-separated-signs-contracted-ends.json",
+      "sha256": "fff297c0f2e826ce59a26f91906edb39532423f76331164ed7082f395171b2bc"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/whole-56-sampling-registration.json",
+      "sha256": "4ac73c93571552e61782ba29fa2bfe5554b980790317efec3a45a19bb615f83d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/hilar-native-crossings.json",
+      "sha256": "59cbb136d544f0a6ebec1c13c1ebdbfad1e6ce1ad3be96d3b500f68967af03cb"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/whole-56-neutral-signed-replay.json",
+      "sha256": "202bc27b5c669fbc535ae3cdf049f3e37818044538c07d96ba2742cfea31dfe2"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/native-rig-field-readback.json",
+      "sha256": "64ed99d686084b228c1bd918cb33c8abf2fa6f3793b245e05490a1a40728b754"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/physical-cap-airway.json",
+      "sha256": "4ec97b9244b209a16f41fb7eed647e629800c92e97df6307ab33a1eba6596e13"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/physical-cap-right-contracted-ends.json",
+      "sha256": "36cdcaaf0a7f2d0733c007aa9246fbd2a1a7f1beb900e6c64215e62fb890b39a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/physical-cap-left-contracted-ends.json",
+      "sha256": "8b5afd9131e90a82b151661072fbce3170a8bf5188b5946d2255a0ba44039279"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/adult-bilateral-five-lobe-eighteen-segment-pulmonary-parenchyma-oblique-horizontal-fissures-hilum-and-pleural-cavities-skl2.10d",
+      "sha256": "8cc338f59d169a9197394fbd7f70a28aad7097424cb818cd9cfd08cfa6ae8f4e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/adult-bilateral-five-lobe-eighteen-segment-pulmonary-parenchyma-oblique-horizontal-fissures-hilum-and-pleural-cavities-skl2.sdfb",
+      "sha256": "51cd27941b198d730cbe194a52ebe9794624ce739bc61d1e47cf12eb33fbedd3"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/adult-bilateral-five-lobe-eighteen-segment-pulmonary-parenchyma-oblique-horizontal-fissures-hilum-and-pleural-cavities-skl2.hmc",
+      "sha256": "affbff1db2a6de510cf1d37f125e959afc2cf9ce652624006127939f330a48a6"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/element.q42",
+      "sha256": "8cf04768f30a221ea2cc7fe164bd634ad460382860289513529522ddd164bf25"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/adult-bilateral-five-lobe-eighteen-segment-pulmonary-parenchyma-oblique-horizontal-fissures-hilum-and-pleural-cavities-skl2.q42",
+      "sha256": "663d1d63af884f19bded4a7db695ae93b4e461e6c5619712122e8e173a9cc732"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/preview/front-view-assumed.png",
+      "sha256": "f8cfd625b5b9049eb79d8d3cbd9e593fca966b70e9b0af8f83affa3a90ce4252"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/preview/side-view-assumed.png",
+      "sha256": "b5433d2ccad86862b7b0506da044e3dbb3120e6ea3217da57cd3f3bf960e3fe5"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/preview/three-quarter-view-assumed.png",
+      "sha256": "c96d28b357e70ba7b9704564583b811a7217ff0a362de83a0f9a38d075919446"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/strict/adult-bilateral-five-lobe-eighteen-segment-pulmonary-parenchyma-oblique-horizontal-fissures-hilum-and-pleural-cavities-skl2.hmc",
+      "sha256": "affbff1db2a6de510cf1d37f125e959afc2cf9ce652624006127939f330a48a6"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/preview/review-receipt.json",
+      "sha256": "1aaa3a171e54051affa6e22b67e8daef489c03fa3883c1bda449600ed09631b6"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/active-assembly-replay/selected-combined-preview/front-view-assumed.png",
+      "sha256": "810943aeccb4733a64a8352a8d27f4d90030bf1f000cb5d5e9bf3418a13d50f2"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/active-assembly-replay/selected-combined-preview/side-view-assumed.png",
+      "sha256": "e3b68b762d0a928ed09a9c4acf830aa88756a3db7dc2fc150c2e7204dab4343e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/active-assembly-replay/selected-combined-preview/three-quarter-view-assumed.png",
+      "sha256": "39adcbf0a99cd6ad6e3e5421cc9e0eec74d167387007af5791db4519c35fef1a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/active-assembly-replay/selected-combined-preview/review-receipt.json",
+      "sha256": "71b0cee3207645e906f6c74077d3b43d63746554020fb4effa20fed34d892e78"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/components/complete-bilateral-segmental-airway-wall.10d",
+      "sha256": "60a931b7253dcf0e12606e6912b3e463bfa25cf1099d4681db82b1c217b6b94b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/components/right-pulmonary-artery.10d",
+      "sha256": "936c9574185e237402e5b6c291bb1aa9c964079497de91eb9469f21f08eede11"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/components/left-pulmonary-artery.10d",
+      "sha256": "7feee70edd49f2943d00db91e92eb22a210013ddd372dd2ba916750b0f7797db"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/components/right-superior-pulmonary-vein.10d",
+      "sha256": "30ccb775ca23af6a7e318a77a0336fa252b71d89a6bdc8cdae6a8289cb8c8e5b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/components/right-inferior-pulmonary-vein.10d",
+      "sha256": "e875a4ed9c1b2ce8eac1b7a53ca36573a6132000d7cf4baaa6d9b2fc9769fdfd"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/components/left-superior-pulmonary-vein.10d",
+      "sha256": "09143b08ae30540b4cac4e418ce4b1465357f2401a7fe27bf67e1dea8b204c7f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/components/left-inferior-pulmonary-vein.10d",
+      "sha256": "0830882726a22496fce762333765432d332896a0880cd1447878eee4ae94ca99"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/anatomical-views/bronchovascular-combined.10d",
+      "sha256": "1906f696c21a0dccd10a2aba0d1c961cb0fd951a6077e9160e4cea8d871992b8"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/anatomical-views/five-lobe-registered.10d",
+      "sha256": "afe3dfbacd2d2f42b87cb4a3bd40bf7967ddc4fa2cc26079fc3a141bb219e5ed"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/anatomical-views/registered-exposed-parenchyma.10d",
+      "sha256": "e161410ede8d65d4dbdda53b79ba8ee4ab48f6458a775a98116fdc98c24b81d5"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/anatomical-views/five-lobe-registered.png",
+      "sha256": "ce8867396a1e7fca94ede08bcf32bd35ceb647fab9ddb346bcd3a3f8f246d08c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/anatomical-views/bronchovascular-combined.png",
+      "sha256": "8c979b6bafe0da2597fa8216fc2a5dc19a2c70ef070e5647a37d966f3f97025e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/anatomical-views/registered-exposed-parenchyma.png",
+      "sha256": "91e2784f5b134ba6041bb8c054f43ee00ef2591e2d19cbd91e3e2db9daed6482"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/element.n3",
+      "sha256": "796b506558671445467e43c9f4e8555ca8f9965e915016152eb23dc2c6ce231e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/element.q42",
+      "sha256": "8cf04768f30a221ea2cc7fe164bd634ad460382860289513529522ddd164bf25"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/adult-bilateral-five-lobe-eighteen-segment-pulmonary-parenchyma-oblique-horizontal-fissures-hilum-and-pleural-cavities-skl2.q42",
+      "sha256": "663d1d63af884f19bded4a7db695ae93b4e461e6c5619712122e8e173a9cc732"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/element.shacl.ttl",
+      "sha256": "0d7ce0d13a53c74cf557e8765790239f823c97a6f11ec544be2ef642938560bc"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/element.shex",
+      "sha256": "cc438715c480a00f0a4a10e10e6ad1e7babe49e37b90e3f1d82c227c8e03e52e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/element.rules.n3",
+      "sha256": "b68ff076c2313b50ca2ede263dc736331432b5e62850adf8f5039451a9de09e8"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/authorship.n3",
+      "sha256": "d100303da0488abe465e3d11ce9b5f840ed25634f002759113ff17b010a20b27"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/manifest.q42.yaml",
+      "sha256": "7ee6983b77b33dcf575f637937f29b2bc40818c4ca12e45a659d2b42352e5e4a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/native-semantic-replay.json",
+      "sha256": "50232f4dbe60c7b901b1c0ec0bf17ed34be88a83d5e9366065ef2ce03006f543"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/registered/airway.10d",
+      "sha256": "bdd394393e2a81a0c21840a80896ae46e490b1ddd56411a0e654b4ee0fd8c03e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/registered/airway.sdfb",
+      "sha256": "f01ee3535ef373fe62c26617910f02c6301adb89458575e6978513046cd7c6a0"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/authoring/airway.vibe",
+      "sha256": "1e1c40df3c2877d25876a605ddc8e37d9fee069a9c5bd78fb5176ffc07260431"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/verification/physical-cap-airway.json",
+      "sha256": "4ec97b9244b209a16f41fb7eed647e629800c92e97df6307ab33a1eba6596e13"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/registered/right.10d",
+      "sha256": "89092106147968a1e4cdf3f4c464ebb2655600236b1c637117dd0ade70b000f4"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/registered/right.sdfb",
+      "sha256": "f0df2cb8367c0f672eeebb08f0971e626002746f8febbf53eab853c1c2b80e74"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/authoring/right.vibe",
+      "sha256": "ea64225db16eb60a4086a0f92952c248023d50325abeecfea33c8df416085be5"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/verification/right-exact-paired-wall-registration.json",
+      "sha256": "5717a4c22e7e609b09a44a2dd1d465634d3cc9f8097ab69470a52dd11290f57f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/verification/physical-cap-right.json",
+      "sha256": "36cdcaaf0a7f2d0733c007aa9246fbd2a1a7f1beb900e6c64215e62fb890b39a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/registered/left.10d",
+      "sha256": "4c6f6830f5a9f0daa3e66bb6c6a6278a7553e91107faf37b07ec2e05d9ff501b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/registered/left.sdfb",
+      "sha256": "4edf42739b7aac381ce230eb3bf70eec989d92e412e40db5ee99c0d7ef4157fb"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/authoring/left.vibe",
+      "sha256": "ead06ee77b8255be292d1dced86b7189e0b010fee83434946afb0b685bce9268"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/verification/left-exact-paired-wall-registration.json",
+      "sha256": "dee7a5743e69dd669689757ecb14637ef6ac6f00faf7bb2dc40a8b172cf5ebdc"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/verification/physical-cap-left.json",
+      "sha256": "8b5afd9131e90a82b151661072fbce3170a8bf5188b5946d2255a0ba44039279"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/registered/whole-sampling-optic.10d",
+      "sha256": "7efdbb276a69ef4b3a5e91b3004f4287895da610bc6a22c61a6240e1c87abece"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/verification/whole-56-sampling-registration.json",
+      "sha256": "4ac73c93571552e61782ba29fa2bfe5554b980790317efec3a45a19bb615f83d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/verification/hilar-native-crossings.json",
+      "sha256": "59cbb136d544f0a6ebec1c13c1ebdbfad1e6ce1ad3be96d3b500f68967af03cb"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/verification/native-rig-field-readback.json",
+      "sha256": "64ed99d686084b228c1bd918cb33c8abf2fa6f3793b245e05490a1a40728b754"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/verification/whole-56-neutral-signed-replay.json",
+      "sha256": "202bc27b5c669fbc535ae3cdf049f3e37818044538c07d96ba2742cfea31dfe2"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/sections/coronal-bilateral-lobes-bronchial-tree.json",
+      "sha256": "64a3450478875e3340aa64c547737032de7210f6b13516284531e435e4b212f6"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/sections/axial-pulmonary-hila-fissures.json",
+      "sha256": "d52227de70dea4c60733a661179fd65d1e3e74f5cc1897e716ba2c0db0ff5f35"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/sections/sagittal-right-three-lobes-pleura.json",
+      "sha256": "6edfb147ff2c90ba71c8da398335c114c18a5bb5b62e13f4d6e114c732dddd3b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/sections/axial-superior-offset-registered-tracheal-lumen.json",
+      "sha256": "034336847eae5a4004ea612bcad47628b1e978d0e426b4084efd1bfb5925b2ce"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/sections/axial-inferior-offset-right-registered-costodiaphragmatic-cavity.json",
+      "sha256": "014e67b472591a47e60b5713c7531247415ba9881c2ab6c4c9e22cd8f5729893"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/sections/axial-inferior-offset-left-registered-costodiaphragmatic-cavity.json",
+      "sha256": "4029302e0ac793c0cda3453876bed8b14b29fb0dedcac11f6583c8ea604028a8"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/components/right_upper.10d",
+      "sha256": "101371a9cae69ea7cc3979428e1d52de6f63b49b20892d9d4f13cc0fafd93cf0"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/inflation/right_upper-reference.10d",
+      "sha256": "245987535477a5bcce115ca02087f338dbf2bc1abc90f583af43efc467a4862d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/inflation/right_upper-inspiration.10d",
+      "sha256": "08da09be9a0e5b14a8a581f2f43ac1576a16b97cf128f2c666b622ce9a28d83a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/components/right_middle.10d",
+      "sha256": "46fc6dfd4b21141d31fb0e6f010917bfb943d74bad5eb9a7cf0cd595a00bbf5a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/inflation/right_middle-reference.10d",
+      "sha256": "235a1eb2d4d02a59d279b8146a6b1f2d4c7a2e4047802b8b302271e4249f1374"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/inflation/right_middle-inspiration.10d",
+      "sha256": "31c7991a7bb7deded74dfd4ddbc17017b044598a089a960b8eb40d4ce5d517ee"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/components/right_lower.10d",
+      "sha256": "53977bb065a7d327772cb2dc71e5674ffff87f873fee14df3a5dfa5eb06f5fb1"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/inflation/right_lower-reference.10d",
+      "sha256": "feeb64f293aed91fb6baa527359db9f55188e16b93798bc6a90ff6dc6890e218"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/inflation/right_lower-inspiration.10d",
+      "sha256": "7cbc6b80634d4f4d8af16ad4dee02b1584ca506fb3e8207c72761b5dfc90e699"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/components/left_upper.10d",
+      "sha256": "8c65d8bc59460a1f131a901d50731674fcb1872d4c93e45b786b6d9b8977ffb9"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/inflation/left_upper-reference.10d",
+      "sha256": "138fd5a474f76ed16b60943f9921c46587d8fa4005ac2281eebf8258f785cfaa"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/inflation/left_upper-inspiration.10d",
+      "sha256": "15d9f60842537d3bc32cd80d0b87cca59613d8d0c2b4a851e11497c3637a7e70"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/components/left_lower.10d",
+      "sha256": "799865cb824526141ed8e660e54fc39bdabdf48252ded3620e9b43241e8fd32c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/inflation/left_lower-reference.10d",
+      "sha256": "c9201af79f981b745b7693477c952c4a19844131aa77b1a1ba6e5d8d744ec92e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/inflation/left_lower-inspiration.10d",
+      "sha256": "6e24d16e485dace0e1c63523bd0065892abfd48c5c92701f35ae578df6531718"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/verification/native-topology-whole.json",
+      "sha256": "ec1433620191196183cd42376149e0457e21902fbb4bbe2abcf13dfdf0af57c5"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/verification/native-topology-airway.json",
+      "sha256": "159b7fc0465852a8ed02a8620d025e0a083c0eef136b3a34487b3b24bba5d5ee"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/verification/native-topology-right.json",
+      "sha256": "b75d6165c10f60cec0f44eb2a03def94243b6d4b8738c7604599f6706022bf77"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/verification/native-topology-left.json",
+      "sha256": "a1488cf5a0c8ce700a3fe0c243da2a94129e939a57e5ee1873b917d47ac89444"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/verification/airway-natural-patency.json",
+      "sha256": "be8b67a1bedd17ecc4293abf5daab62dc2712a0ef18ffa320e20fe3671b2492e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/verification/pleura-separated-signs.json",
+      "sha256": "fff297c0f2e826ce59a26f91906edb39532423f76331164ed7082f395171b2bc"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/verification/active-native-composition.json",
+      "sha256": "2dfcfe00cfd0b239e655b9c699e0ea2818e2d2aec496db893a18de9dc52b39d7"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/verification/eighteen-exact-lobar-placements.json",
+      "sha256": "aff78c8ffd190f4448640ef936408de4e0766d5826b112f43ce662951ca628eb"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/verification/pose-geometry-receipt.json",
+      "sha256": "9321fd3d1e0f91547c2df39d115f5c70c12bdde5c6d7c6d8d7a4b0b694012730"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/authoring/author.py",
+      "sha256": "b0a0864a4c2796881e5d0e46144760212c4efb7204bef166f992abb85e585161"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/authoring/lung_chart.py",
+      "sha256": "5eb30fba625f1bafcd8f37f273b0f3d1487c663ae0876b9231bb647314d1cf07"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/authoring/bronchial_chart.py",
+      "sha256": "aea5f7c4ff40a30dba7de50eaece88d7c747fbce0face1fed8c8f6f68fd76295"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/authoring/bronchial_wall.py",
+      "sha256": "4e6016c0d5ee9175989c16523eb40cc6301ee74dbe132e3d5fbfb529c1d93ddc"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/authoring/hilar_chart.py",
+      "sha256": "b67fd575070cf6a523f899793e7725ddc97eef83f5aecca844151515c666647e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/authoring/parietal_chart.py",
+      "sha256": "83ed719f3a62d049a02f3cf492a4de59914d4c3c217a9e6eb63e6738f02358a9"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/authoring/semantics.py",
+      "sha256": "c49e934c259bb6b066ad851b74ca43e49afd537ad54a8c5a9a4f5ff31796521b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/authoring/sections.py",
+      "sha256": "12587cc8640c1c79c5a98c475b5c5cbbef736c4aaba149ee20a2e20a992ec931"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/authoring/attachment.py",
+      "sha256": "c0536a9fe188862538ceff5f9e82abc9d469146d86a1765152ef32e9ccf6a3ba"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/authoring/proof_measure.py",
+      "sha256": "12940edb4fac040c365996d7bf7056bea10e8b1f22c4deecbd08705588fa9e94"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/authoring/pleural_proof.py",
+      "sha256": "39ef7b67116b454b9a7ed692961a17ff9d89be621f896d646d00b4bc358ff513"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/authoring/pleural_sector.py",
+      "sha256": "96bc0359f7d92b26e311e449c8d28a6ee92d5cf16f2d901e4d594eb4fbdcbeb1"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/authoring/native_cap_replay.py",
+      "sha256": "daa7234b89be1d4d5516f8fa8e1431f23c224338647a5ff62ee55a66fc5b56b5"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/authoring/topology.py",
+      "sha256": "0ea5d71fcacb81be89ce2110c67bcfda24b25027e9ae52599cee82bc444d2789"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/authoring/crossings.py",
+      "sha256": "b5615362f722757af4eeccb1e05569e8a014111cdfc30879efc71794f20f5198"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/authoring/release.py",
+      "sha256": "fef8bfa643d06f86b8af9781cfbd4a3ae87358788cd566d84beb65c88da2b21d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/authoring/inflation_state.py",
+      "sha256": "3eecc9d7cfa109578bd44b0365b9a77c9bbd2f49fb4e8803cd1f13691e95cefa"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/authoring/regional_views.py",
+      "sha256": "adeef517e839d9189333df7474e7d06e3432c14bed68605ce0431d94dad62979"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/authoring/replay_active_composition.py",
+      "sha256": "d4a3f79ac01df4a1fcb5d89dba4ed2b8a71c724840bcc065813a3b04a0a6e7d7"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/authoring/sampling_proof.py",
+      "sha256": "b1b54f51597fa9be8fd341093a0b39f5c72d63e694f279c52745c95b164a913a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/authoring/whole_field_review.py",
+      "sha256": "dc1766f213c0f10ae6c3d21ffa28a356e3d9cfe19c1f0a3505b65f965dea7756"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/authoring/rig_review.py",
+      "sha256": "69d366bc177994a89ecf981af31c9bd2a2edbcf062131b496cf8c2f69a1b2c63"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/authoring/whole.vibe",
+      "sha256": "7c88e5a45c73c56eb81a04c6a487f95e1cc7cb41e8af11220d667e41f28ffc86"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/authoring/arbor.vibe",
+      "sha256": "3db1d054991f71b6dfde18e49d797d76f77cb45248630b5025270f63feec0eec"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/authoring/lobes.vibe",
+      "sha256": "d9ec72fbf6e678f03e3d946a66493adb58c9217510eab9477ada7189caafa60a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/authoring/inflation.vibe",
+      "sha256": "a7e8cc3f5b8376954f892d0fc03948e127bee7d3123c7ecb899602705770d514"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/authoring/regional.vibe",
+      "sha256": "9df8f82369e980b7cab0f2f5286d3ecdab17eb73e04394dc744fa679a474c62b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/authoring/hila.vibe",
+      "sha256": "553909b5976c123985a00dc3b526309c4bdeb465225886eb4da3c492da616164"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/canonical/export/authoring/cuts.vibe",
+      "sha256": "4b7127dcb503e31662c9a8e0f0248cc9b71010ef0726875ad94c4c32c6d07bc5"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/airway-probe-g/export/airway.10d",
+      "sha256": "60a931b7253dcf0e12606e6912b3e463bfa25cf1099d4681db82b1c217b6b94b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/hilar-probe-c/export/right-pulmonary-artery.10d",
+      "sha256": "936c9574185e237402e5b6c291bb1aa9c964079497de91eb9469f21f08eede11"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/hilar-probe-c/export/left-pulmonary-artery.10d",
+      "sha256": "7feee70edd49f2943d00db91e92eb22a210013ddd372dd2ba916750b0f7797db"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/hilar-probe-c/export/right-superior-pulmonary-vein.10d",
+      "sha256": "30ccb775ca23af6a7e318a77a0336fa252b71d89a6bdc8cdae6a8289cb8c8e5b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/hilar-probe-c/export/right-inferior-pulmonary-vein.10d",
+      "sha256": "e875a4ed9c1b2ce8eac1b7a53ca36573a6132000d7cf4baaa6d9b2fc9769fdfd"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/hilar-probe-c/export/left-superior-pulmonary-vein.10d",
+      "sha256": "09143b08ae30540b4cac4e418ce4b1465357f2401a7fe27bf67e1dea8b204c7f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/hilar-probe-c/export/left-inferior-pulmonary-vein.10d",
+      "sha256": "0830882726a22496fce762333765432d332896a0880cd1447878eee4ae94ca99"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/native-region-sac-d/export/hilar-anatomical-view.10d",
+      "sha256": "1906f696c21a0dccd10a2aba0d1c961cb0fd951a6077e9160e4cea8d871992b8"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/probe-e/export/lobes-display.10d",
+      "sha256": "afe3dfbacd2d2f42b87cb4a3bd40bf7967ddc4fa2cc26079fc3a141bb219e5ed"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/native-region-sac-d/export/cutaway-anatomical-view.10d",
+      "sha256": "e161410ede8d65d4dbdda53b79ba8ee4ab48f6458a775a98116fdc98c24b81d5"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/native-whole-sac-b/export/adult-bilateral-five-lobe-eighteen-segment-pulmonary-parenchyma-oblique-horizontal-fissures-hilum-and-pleural-cavities-skl2.10d",
+      "sha256": "8cc338f59d169a9197394fbd7f70a28aad7097424cb818cd9cfd08cfa6ae8f4e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/native-whole-sac-b/export/adult-bilateral-five-lobe-eighteen-segment-pulmonary-parenchyma-oblique-horizontal-fissures-hilum-and-pleural-cavities-skl2.sdfb",
+      "sha256": "51cd27941b198d730cbe194a52ebe9794624ce739bc61d1e47cf12eb33fbedd3"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/native-final-cuts-contracted-ends/export/sections/coronal-bilateral-lobes-bronchial-tree.json",
+      "sha256": "64a3450478875e3340aa64c547737032de7210f6b13516284531e435e4b212f6"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/native-final-cuts-contracted-ends/export/sections/axial-pulmonary-hila-fissures.json",
+      "sha256": "d52227de70dea4c60733a661179fd65d1e3e74f5cc1897e716ba2c0db0ff5f35"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/native-final-cuts-contracted-ends/export/sections/sagittal-right-three-lobes-pleura.json",
+      "sha256": "6edfb147ff2c90ba71c8da398335c114c18a5bb5b62e13f4d6e114c732dddd3b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/airway-field-b/export/airway.10d",
+      "sha256": "bdd394393e2a81a0c21840a80896ae46e490b1ddd56411a0e654b4ee0fd8c03e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/airway-field-b/export/airway.sdfb",
+      "sha256": "f01ee3535ef373fe62c26617910f02c6301adb89458575e6978513046cd7c6a0"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/native-final-cuts-contracted-ends/export/sections/axial-superior-offset-registered-tracheal-lumen.json",
+      "sha256": "034336847eae5a4004ea612bcad47628b1e978d0e426b4084efd1bfb5925b2ce"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/pleural-sector-right-e/export/right.10d",
+      "sha256": "89092106147968a1e4cdf3f4c464ebb2655600236b1c637117dd0ade70b000f4"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/pleural-sector-right-e/export/right.sdfb",
+      "sha256": "f0df2cb8367c0f672eeebb08f0971e626002746f8febbf53eab853c1c2b80e74"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/native-final-cuts-contracted-ends/export/sections/axial-inferior-offset-right-registered-costodiaphragmatic-cavity.json",
+      "sha256": "014e67b472591a47e60b5713c7531247415ba9881c2ab6c4c9e22cd8f5729893"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/pleural-sector-left-e/export/left.10d",
+      "sha256": "4c6f6830f5a9f0daa3e66bb6c6a6278a7553e91107faf37b07ec2e05d9ff501b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/pleural-sector-left-e/export/left.sdfb",
+      "sha256": "4edf42739b7aac381ce230eb3bf70eec989d92e412e40db5ee99c0d7ef4157fb"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave76/resp-bilateral-five-lobe-lungs-r3/native-final-cuts-contracted-ends/export/sections/axial-inferior-offset-left-registered-costodiaphragmatic-cavity.json",
+      "sha256": "4029302e0ac793c0cda3453876bed8b14b29fb0dedcac11f6583c8ea604028a8"
+    }
+  ]
+}

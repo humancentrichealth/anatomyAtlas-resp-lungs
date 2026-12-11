@@ -1,0 +1,9 @@
+{
+  "job": "RESP-LUNGS",
+  "assetId": "urn:qualia:anatomy:medical-atlas:respiratory:adult-reference:adult-bilateral-five-lobe-eighteen-segment-pulmonary-parenchyma-oblique-horizontal-fissures-hilum-and-pleural-cavities-skl2:r3",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "Five physically distinct adult lobes and true fissural separations, with 18 registered bronchopulmonary territories, bilateral mediastinal pleural sleeves and costodiaphragmatic recesses, and an active same-frame complete bronchial and six-channel pulmonary hilar composition. The native signed primary contains the proximal tracheobronchial geometry, both pleural regions and each lung lobe.",
+  "openScope": "A representative engineering anatomy and movement chart. Ordinary costal pleural liquid film and dependent recess dimensions are deliberately enlarged for teaching and field resolution. The primary uses a continuous supporting parietal wall. Individual hilar reflection and terminal acinar continuum are simplified. Distal airways and pulmonary vascular roots have separately active registered native geometry. Patient anatomy, pressure or transport calibration, and clinical deployment remain open. At whole-field resolution the posterior pleural seeds and tracheal seed connect to the same exterior component. The finite registered pleural sectors certify the local wall interval. The primary mesh retains its full detail and its signed field uses a coarser same-frame sampling mesh.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave76\\resp-bilateral-five-lobe-lungs-r3"
+}

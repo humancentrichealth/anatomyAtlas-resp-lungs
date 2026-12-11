@@ -1,0 +1,38 @@
+{
+  "schema": "humancentrichealth.emf-chromophore-fit/v4",
+  "slug": "bilateral_lungs",
+  "tissue_profile": "alveolar_pleural_oxyhemoglobin",
+  "surface_rgba_textures_stored": 0,
+  "emf_field_kind": "0x0100",
+  "spectral_domain_nm": [
+    380.0,
+    780.0
+  ],
+  "observed_d65_reference_stats": {
+    "mean_srgb_for_jakob_uplift_only": [
+      0.7855,
+      0.4757,
+      0.425
+    ],
+    "p10_srgb": [
+      0.5529,
+      0.2392,
+      0.1961
+    ],
+    "p90_srgb": [
+      0.9686,
+      0.7333,
+      0.702
+    ]
+  },
+  "chromophore_volume_fractions": {
+    "oxyhemoglobin_fraction": 0.5531,
+    "deoxyhemoglobin_fraction": 0.0647,
+    "bilirubin_biliverdin_fraction": 0.0,
+    "hydroxyapatite_mineral_fraction": 0.0408,
+    "melanin_lipofuscin_fraction": 0.0751,
+    "water_collagen_scattering_fraction": 0.4549
+  },
+  "optical_ior": 1.385,
+  "subsurface_mean_free_path_mm": 2.4
+}
