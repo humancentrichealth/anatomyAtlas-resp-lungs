@@ -1,8 +1,8 @@
 %YAML 1.2
 ---
 '@context':
-  q42: https://qualia.io/ontology/q42#
-  synth: https://qualia.io/ontology/synth#
+  q42: https://ns.civics.au/qualiadb/core#
+  synth: https://ns.civics.au/qualiadb/synth#
   values: https://ns.webcivics.net/values/
   spc: https://ns.webcivics.net/social-permissive-commons/
 '@id': urn:qualia:material-dag:sha256:f48cf752f76ea6d9cb25b4d4226c97578ee0a811ecf3b6e12aaa022295c61337

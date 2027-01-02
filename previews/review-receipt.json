@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1096064,
-    "path": "\\\\?\\C:\\github\\HumanCentricHealth\\anatomyAtlas-resp-lungs\\dist\\resp-lungs-hero-v2-emf.10d",
+    "path": "dist/resp-lungs-hero-v2-emf.10d",
     "sha256": "7fdc7207d309125e389d2ea779a95e7c40c9ce2427a4be8a62261860e80472ab"
   },
   "textures": {
     "asset_key": "inputs/resp-lungs-hero-v2-emf.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\HumanCentricHealth\\anatomyAtlas-resp-lungs\\dist\\resp-lungs-hero-v2.hmc",
+    "hmc_path": "dist/resp-lungs-hero-v2.hmc",
     "hmc_sha256": "914423a39799b09aa2a52bef83df28cb0aead99bb1d1098f8eea245b09061804",
     "requested": 0,
     "resident": 0
